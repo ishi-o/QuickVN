@@ -1,26 +1,28 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <div id="app-container">
+    <router-view />
+  </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-
 export default {
   name: 'App',
-  components: {
-    HelloWorld
-  }
-}
+};
 </script>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+/* 全局样式 */
+html, body {
+  margin: 0;
+  padding: 0;
+  /* 统一为情景剧的字体和黑白配色 */
+  font-family: "SimSun", "宋体", serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+#app-container {
+  width: 100%;
+  min-height: 100vh;
 }
 </style>
